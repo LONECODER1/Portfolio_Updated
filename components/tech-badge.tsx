@@ -7,7 +7,7 @@ import {
   SiNpm, SiCloudflare, SiDocker, SiPostgresql, SiPrisma, 
   SiMongodb, SiRedis, SiCplusplus, SiPython, SiGo, SiJavascript,
   SiTypescript, SiStreamlit, SiShadcnui, SiVercel, SiFigma, SiNestjs,
-  SiOpencv, SiOnnx
+  SiOpencv, SiOnnx, SiStorybook, SiJest, SiEslint, SiTestinglibrary, SiSqlite, SiLangchain, SiTrpc, SiRabbitmq, SiPydantic, SiPostman, SiNumpy, SiHuggingface, SiElevenlabs
 } from "react-icons/si";
 import { FaAws as SiAmazonaws } from "react-icons/fa";
 import { VscTerminal } from "react-icons/vsc";
@@ -17,6 +17,16 @@ import { FaFilm } from "react-icons/fa";
 
 const iconMap: Record<string, React.ReactNode> = {
   "React": <SiReact size={18} className="text-sky-400" />,
+  "React.js": <SiReact size={18} className="text-sky-400" />,
+  "Storybook": <SiStorybook size={18} className="text-pink-500" />,
+  "Jest": <SiJest size={18} className="text-rose-500" />,
+  "ESLint": <SiEslint size={18} className="text-indigo-400" />,
+  "React Testing Library": <SiTestinglibrary size={18} className="text-red-500" />,
+  "SQLite": <SiSqlite size={18} className="text-sky-400" />,
+  "LangGraph": <SiLangchain size={18} className="text-emerald-400" />,
+  "LangChain": <SiLangchain size={18} className="text-emerald-400" />,
+  "RabbitMQ": <SiRabbitmq size={18} className="text-orange-500" />,
+  "Pydantic": <SiPydantic size={18} className="text-pink-500" />,
   "Next.js": <SiNextdotjs size={18} className="text-white" />,
   "Nextjs": <SiNextdotjs size={18} className="text-white" />,
   "Tailwind CSS": <SiTailwindcss size={18} className="text-teal-400" />,
@@ -30,6 +40,8 @@ const iconMap: Record<string, React.ReactNode> = {
   "Docker": <SiDocker size={18} className="text-blue-500" />,
   "Postgres": <SiPostgresql size={18} className="text-blue-400" />,
   "PostgreSQL": <SiPostgresql size={18} className="text-blue-400" />,
+  "Neon PostgreSQL": <SiPostgresql size={18} className="text-emerald-400" />,
+  "tRPC": <SiTrpc size={18} className="text-sky-400" />,
   "Prisma": <SiPrisma size={18} className="text-white" />,
   "MongoDB": <SiMongodb size={18} className="text-green-500" />,
   "Redis": <SiRedis size={18} className="text-red-600" />,
@@ -41,15 +53,22 @@ const iconMap: Record<string, React.ReactNode> = {
   "AWS": <SiAmazonaws size={18} className="text-orange-400" />,
   "Streamlit": <SiStreamlit size={18} className="text-red-500" />,
   "Shadcn": <SiShadcnui size={18} className="text-white" />,
+  "shadcn/ui": <SiShadcnui size={18} className="text-white" />,
   "Vercel": <SiVercel size={18} className="text-white" />,
   "Figma": <SiFigma size={18} className="text-pink-400" />,
   "Hackathon": <SiMajorleaguehacking size={18} className="text-pink-400" />,
   "JWT": <SiJsonwebtokens size={18} className="text-white" />,
+  "PyJWT": <SiJsonwebtokens size={18} className="text-white" />,
   "Convex": <GiCircularSaw size={18} className="text-orange-400" />,
   "Gemini": <SiGooglegemini size={18} className="text-blue-400" />,
   "Socket": <SiSocketdotio size={18} className="text-white" />,
   "NestJS": <SiNestjs size={18} className="text-red-500" />,
   "ONNX": <SiOnnx size={18} className="text-red-500" />,
+  "ONNX Runtime": <SiOnnx size={18} className="text-red-500" />,
+  "Postman": <SiPostman size={18} className="text-orange-500" />,
+  "NumPy": <SiNumpy size={18} className="text-sky-400" />,
+  "Hugging Face Tokenizers": <SiHuggingface size={18} className="text-yellow-400" />,
+  "ElevenLabs STT/TTS": <SiElevenlabs size={18} className="text-white" />,
   "OpenCV": <SiOpencv size={18} className="text-green-600" />,
   "FFmpeg": <FaFilm size={18} className="text-green-500" />,
   "RBAC": <VscTerminal size={18} className="text-zinc-400" />,

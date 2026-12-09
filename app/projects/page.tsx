@@ -27,13 +27,13 @@ export default function ProjectsPage() {
   const categories = [
     { key: "all", label: "All" },
     { key: "web", label: "Web" },
-    { key: "ai", label: "AI" },
-    { key: "hackathon", label: "Hackathon" },
-    { key: "core", label: "Core" },
+    { key: "ai", label: "GenAI" },
+    // { key: "hackathon", label: "Hackathon" },
+    // { key: "core", label: "Core" },
   ];
 
   const filteredProjects = [...projectData]
-    .reverse()
+    // .reverse()
     .filter((project) => {
       const categories = Array.isArray(project.category) ? project.category : [project.category];
       return (

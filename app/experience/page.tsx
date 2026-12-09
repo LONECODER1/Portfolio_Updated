@@ -59,10 +59,12 @@ export default function ExperiencePage() {
                   </div>
                   <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-zinc-400 font-medium">
                     <span className="text-zinc-200">{exp.title}</span>
-                    <div className="flex items-center gap-1.5 text-sm">
-                      <MapPin size={14} className="text-zinc-500" />
-                      {exp.location}
-                    </div>
+                    {exp.location && (
+                      <div className="flex items-center gap-1.5 text-sm">
+                        <MapPin size={14} className="text-zinc-500" />
+                        {exp.location}
+                      </div>
+                    )}
                   </div>
                 </div>
 

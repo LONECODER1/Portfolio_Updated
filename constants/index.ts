@@ -54,7 +54,7 @@ export interface ExperienceItem {
   company: string;
   type: string;
   duration: string;
-  location: string;
+  location?: string;
   technologies: string[];
   description: string[];
   links?: {
@@ -136,58 +136,103 @@ export const siteConfig: SiteConfig = {
 // ------------------------------------------
 export const projectData: ProjectItem[] = [
   {
-    image: "/codeweb.png",
-    title: "CodeWeb IDE",
-    description: "Cloud-based collaborative web IDE and interactive coding environment.",
-    url: "https://github.com/lonecoder1/codeweb",
-    live: "https://codeweb-frontend.vercel.app",
-    tech: ["React", "Monaco Editor", "Node.js", "Socket.io", "Tailwindcss"],
+    image: "/insightEdge.png",
+    title: "Multi-Agent Financial LLM",
+    description:
+      "Architected a hierarchical multi-agent LLM system using LangGraph and Groq APIs, orchestrating 8 specialized AI agents to process real-time financial data, reducing research cycle times by 85% while maintaining a 7,000-token per-run efficiency cap. Engineered a scalable 3-layer memory architecture using ChromaDB, SQLite, and state graphs, implementing a Conditional Value at Risk (CVaR) gating mechanism to filter high-risk trades with 95% confidence. Designed a high-throughput adversarial reasoning pipeline utilizing Qwen 3.8 (27B), consolidating 5-stage deliberations into a single-pass API call that reduced inference latency by 40% and lowered decision variance.",
+    url: "",
+    tech: ["LangGraph", "Groq API", "ChromaDB", "SQLite", "Python", "Qwen 3.8"],
+    category: ["ai"],
+  },
+  {
+    image: "/NexusFlows.png",
+    title: "NexusFlows",
+    description:
+      "Architected a serverless workflow engine using Next.js 15, Inngest, and Neon PostgreSQL running an O(V + E) Topological Sort DAG resolver with isolated concurrency locks, executing complex branching pipelines with <250ms cold-start execution and zero circular-dependency deadlocks. Engineered an interactive workflow canvas using React 19, @xyflow/react, and Jotai atomic state, combined with @inngest/realtime WebSocket channels to stream step-by-step telemetry under <80ms latency while maintaining a steady 60 FPS across 100+ visual nodes by eliminating re-render cascades. Optimized the frontend with Next.js App Router Server Components, Geist font preloading, dynamic metadata generation, and zero-layout-shift theming, scoring 98+ on Google Lighthouse with an LCP of <0.9s, TTFB of <120ms, and INP under 50ms for maximum search discoverability. Implemented an orchestration layer across 17+ modular executors (Vercel AI SDK for OpenAI, Anthropic, Gemini, Groq, Stripe, Resend) featuring deterministic step memoization and 3x exponential-backoff retries—reducing duplicate LLM API costs by ~40% and securing secrets via AES-256 encryption and 100% end-to-end tRPC v11 type safety.",
+    url: "https://github.com/LONECODER1/NexusFlows",
+    live: "https://nexus-flows-pi.vercel.app",
+    tech: [
+      "Next.js",
+      "React Flow",
+      "Inngest",
+      "tRPC",
+      "Prisma",
+      "Neon PostgreSQL",
+      "Better Auth",
+      "Jotai",
+    ],
+    category: ["web"],
+  },
+  {
+    image: "",
+    title: "Online Examination Platform",
+    description:
+      "Architected a Dockerized Node.js microservices backend with an 8-worker RabbitMQ pool for asynchronous test evaluation, sustaining 2,000+ concurrent submissions with <50ms API response latency. Built a real-time analytics engine using Prisma ORM across a 20+ entity schema, utilizing optimized SQL aggregations to instantly compute chapter weaknesses and pace metrics across 100+ exams. Slashed primary database read load by 85% via Redis in-memory caching and O(1) bitmaps for streaks and dashboards, accelerating media delivery to the edge with Cloudflare Workers and Backblaze B2. Hardened APIs against DDoS and scraping by developing custom Redis rate limiters (Token Bucket and Sliding Window), paired with dual-token (Access/Refresh) JWT authentication and AES-256 payload encryption.",
+    url: "",
+    tech: ["Next.js", "Docker", "Node.js", "PostgreSQL", "Redis", "RabbitMQ"],
     category: ["web", "fullstack"],
   },
   {
-    image: "/fikc.png",
-    title: "AI Traffic Optimization",
-    description: "Reinforcement learning traffic control optimization simulated in SUMO.",
-    url: "https://github.com/lonecoder1/fikc",
-    live: "https://fikc.vercel.app/",
-    tech: ["Python", "SUMO", "RL", "Streamlit", "FastAPI"],
-    category: ["ai", "hackathon"],
+    image: "/amazonCSA.png",
+    title: "Customer Support Agent",
+    description:
+      "Created a Corrective RAG pipeline in LangGraph with Qdrant, HyDE query expansion, and strip-level document scoring, achieving a 0.635 RAG score (+9.5% vs. naive RAG, +67% vs. regex baseline) with 0.540 faithfulness and 0.627 answer relevance. Designed a 25-intent support classifier with 1–10 severity gating and deterministic human escalation using Pydantic v2 and LangSmith tracing, reaching 80% intent accuracy and escalating 100% of critical security and fraud test cases. Constructed a data pipeline filtering 1M+ records (500 MB) into 374K tweets across 82,557 threads, building an 850-thread knowledge base and a 200-sample golden benchmark (17 edge-case classes) for LLM-as-judge evaluation; shipped a Streamlit chat app with SQLite-persisted sessions and dual-tier memory.",
+    url: "",
+    tech: [
+      "Python",
+      "LangGraph",
+      "LangChain",
+      "LangSmith",
+      "Qdrant",
+      "Groq",
+      "Streamlit",
+      "Pydantic",
+      "SQLite",
+    ],
+    category: ["ai"],
   },
   {
-    image: "/medivision.png",
-    title: "MediVision AI",
+    image: "/MultiModal_AI_Assistant.png",
+    title: "Multimodal AI Assistant",
+    description:
+      "Full-stack multimodal AI assistant built with FastAPI, LangGraph, LangChain, Pinecone, MongoDB, Redis, RabbitMQ, Next.js, Anam AI WebRTC SDK, and ElevenLabs STT/TTS.",
+    url: "",
+    tech: [
+      "FastAPI",
+      "LangGraph",
+      "LangChain",
+      "OpenRouter",
+      "Pinecone",
+      "Hugging Face Tokenizers",
+      "FastMCP",
+      "Redis",
+      "RabbitMQ",
+      "PyJWT",
+      "Bcrypt",
+      "Brevo SMTP",
+      "BeautifulSoup4",
+      "Anam AI WebRTC SDK",
+      "ElevenLabs STT/TTS",
+    ],
+    category: ["ai", "web"],
+  },
+  {
+    image: "/Vector.png",
+    title: "VectorUI Component Library",
+    description: "A premium, production-ready React component library built with TypeScript, Tailwind CSS, and Framer Motion. VectorUI provides high-quality, accessible UI primitives and layout systems for modern web applications.",
+    url: "https://github.com/LONECODER1/VectorUI_Client",
+    live: "https://vector-ui-client.vercel.app",
+    tech: ["React", "TypeScript", "Tailwind CSS","Storybook","npm"],
+    category: ["web"],
+  },
+  {
+    image: "/chatterverse.png",
+    title: "ChatterVerse",
     description: "Intelligent diagnostic assistant for analyzing radiological scans and generating clinical summaries.",
-    url: "https://github.com/lonecoder1/medivision",
-    live: "https://github.com/lonecoder1/medivision",
+    url: "https://github.com/LONECODER1/ChatterVerse",
+    live: "https://chatterverse-mxuz.onrender.com",
     tech: ["Python", "FastAPI", "React", "PyTorch", "Tailwindcss"],
-    category: ["ai", "healthcare"],
-  },
-  {
-    image: "/enhance.png",
-    title: "Image Enhancer & Vectorizer",
-    description: "Neural-network image upscaler and raster-to-vector tracing utility.",
-    url: "https://github.com/lonecoder1/enhance",
-    live: "https://github.com/lonecoder1/enhance",
-    tech: ["Next.js", "TypeScript", "Canvas API", "WebGL"],
-    category: ["web", "tools"],
-  },
-  {
-    image: "/quickdesk.png",
-    title: "QuickDesk Workflow",
-    description: "Real-time task synchronization dashboard with offline persistence and keyboard-driven shortcuts.",
-    url: "https://github.com/lonecoder1/quickdesk",
-    live: "https://github.com/lonecoder1/quickdesk",
-    tech: ["Next.js", "Prisma", "PostgreSQL", "Tailwindcss"],
-    category: ["web", "productivity"],
-  },
-  {
-    image: "/nodal.png",
-    title: "Nodal Network Graph",
-    description: "Interactive graph visualizer for exploring complex relational networks in real-time.",
-    url: "https://github.com/lonecoder1/nodal",
-    live: "https://github.com/lonecoder1/nodal",
-    tech: ["TypeScript", "D3.js", "React", "Tailwindcss"],
-    category: ["tools", "visualization"],
+    category: ["web"],
   },
 ];
 
@@ -197,37 +242,16 @@ export const projectData: ProjectItem[] = [
 export const experienceData: ExperienceItem[] = [
   {
     id: 1,
-    title: "Full-Stack Software Engineer",
-    company: "Tech Systems",
-    type: "Current",
-    duration: "2025 - Present",
-    location: "Remote",
-    technologies: ["Next.js", "TypeScript", "Node.js", "PostgreSQL", "Docker", "AWS"],
-    description: [
-      "Architecting scalable full-stack web applications and microservices handling high concurrency.",
-      "Optimizing database queries and cache layers to reduce p99 response latencies by 40%.",
-      "Building responsive, accessible frontend interfaces and internal automation tooling.",
-    ],
-    links: {
-      website: "#",
-    },
-  },
-  {
-    id: 2,
-    title: "Software Engineer Intern",
-    company: "Innovation Labs",
+    title: "Software Development Engineer",
+    company: "Uzence Design Studio",
     type: "Completed",
-    duration: "2024 - 2025",
-    location: "Remote / Onsite",
-    technologies: ["React", "FastAPI", "MongoDB", "Redis", "TypeScript"],
+    duration: "August 2025 – December 2025",
+    technologies: ["React.js", "Tailwind CSS", "Storybook", "Jest", "ESLint"],
     description: [
-      "Developed RESTful APIs and real-time WebSocket communication pipelines.",
-      "Migrated critical frontend components to modern TypeScript and React patterns.",
-      "Collaborated in agile sprint cycles with cross-functional design and product teams.",
+      "Developed a production-grade React.js design system with 13+ reusable, WCAG-aligned UI components using Tailwind CSS across 5+ cross-functional teams and standardizing a cohesive component library.",
+      "Implemented extensible, stateless components using component-driven development, separation of concerns, and DRY principles across the entire component library.",
+      "Authored unit and integration tests (Jest, React Testing Library) across 30+ scenarios for 95% coverage, documented all components in Storybook, and streamlined ESLint rules to improve CI/CD code health.",
     ],
-    links: {
-      website: "#",
-    },
   },
 ];
 
@@ -235,7 +259,7 @@ export const experienceData: ExperienceItem[] = [
 // 🏆 4. ACHIEVEMENTS & HACKATHONS DATA
 // ------------------------------------------
 export const achievementsData: AchievementItem[] = [
-    {
+  {
     id: 1,
     title: "Hacktopia 24-Hour Hackathon",
     subtitle: "1st Position Winner",

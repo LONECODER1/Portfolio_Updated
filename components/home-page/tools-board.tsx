@@ -258,8 +258,12 @@ export default function ToolsBoard() {
                               </div>
                               <div className="flex items-center gap-2 text-xs text-emerald-400 font-semibold">
                                 <span>{exp.company}</span>
-                                <span className="text-emerald-800">•</span>
-                                <span className="text-emerald-600">{exp.location}</span>
+                                {exp.location && (
+                                  <>
+                                    <span className="text-emerald-800">•</span>
+                                    <span className="text-emerald-600">{exp.location}</span>
+                                  </>
+                                )}
                               </div>
                               <ul className="space-y-1.5 pt-1 text-xs text-emerald-300/80 leading-relaxed">
                                 {exp.description.map((desc, idx) => (
